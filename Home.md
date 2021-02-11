@@ -5,4 +5,4 @@
 > More building blocks!
 
 ## Features
-* [🪵 Blocks](https://github.com/DawnTeamMC/NookBuild/wiki/Blocks)
+* [🧱 Blocks](https://github.com/DawnTeamMC/NookBuild/wiki/Blocks)
