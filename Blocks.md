@@ -23,10 +23,9 @@ All of those blocks can be turned into stairs and slabs:
 
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/screenshots/terracotta_and_concrete.png)
 
-All of those blocks can be turned into stairs, slabs, walls, buttons and pressure plates:
-- Terracotta
-- Concrete
+Terracotta and concrete can be turned into stairs, slabs, walls, buttons and pressure plates.
 
+![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/screenshots/stained_blocks.png)
 
 All of those blocks can be turned into stairs, slabs and walls:
 - Colored Bricks
