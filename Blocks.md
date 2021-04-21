@@ -1,8 +1,4 @@
-- [🪵 Wood Blocks](#Wood-Blocks)
 - [🪨 Stone Blocks](#Stone-Blocks)
-
-# Wood Blocks
-![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/screenshots/wood_blocks.png)
 
 # Stone Blocks
 ![](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/screenshots/stone_blocks.png)
