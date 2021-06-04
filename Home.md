@@ -1,8 +1,8 @@
-# Welcome to the NookBuild wiki!
+# Welcome to the Artisanat wiki!
 
-![NookBuild](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/nookbuild/header.png)
+![Artisanat](https://raw.githubusercontent.com/DawnTeamMC/DawnTeamMC/master/artisanat/header.png)
 
 > More building blocks!
 
 ## Features
-* [🧱 Blocks](https://github.com/DawnTeamMC/NookBuild/wiki/Blocks)
+* [🧱 Blocks](https://github.com/DawnTeamMC/Artisanat/wiki/Blocks)
