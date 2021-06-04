@@ -1,6 +1,6 @@
 ## Links
-* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/nookbuild)
-* [Modrinth](https://modrinth.com/mod/nookbuild)
+* [CurseForge](https://www.curseforge.com/minecraft/mc-mods/artisanat)
+* [Modrinth](https://modrinth.com/mod/artisanat)
 
 ## Our other mods
 * [🌳 Promenade](https://github.com/DawnTeamMC/Promenade/wiki)
